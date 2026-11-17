@@ -1,0 +1,13 @@
+whisperx
+torch
+torchaudio
+scenedetect
+auto-editor
+mediapipe
+ultralytics
+paddleocr
+yt-dlp
+numpy
+opencv-python
+soundfile
+requests

@@ -1,0 +1,5 @@
+/video/
+/.env
+/note.txt
+/renderer/node_modules/
+**/node_modules/
